@@ -1,6 +1,6 @@
-# Aggio Assistant for AutoCAD - Docs
+# AggioAssistant for AutoCAD - Docs
 
-The documentation of [Aggio Assistant for AutoCAD](https://github.com/Aggio-Labs/AggioAssistant-forAutocad),
+The documentation of [AggioAssistant for AutoCAD](https://github.com/Aggio-Labs/AggioAssistant-forAutocad),
 published at https://aggio-labs.github.io/AggioAssistant-forAutocad.docs/: the **User Guide** (English and
 French, the help installed with the plug-in) and the **Developer docs** (`dev/`: how the code works).
 
